@@ -321,7 +321,9 @@ Set stepper motor current
 
 Select tool.
 This is used with multi material printer for switching between extruders.
+
 **Example:**
+
 `T0`
 First extruder (counted from the left) will be used.
 
