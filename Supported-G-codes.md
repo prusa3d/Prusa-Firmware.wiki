@@ -299,7 +299,8 @@ Load filament
 ### M702
 Unload filament
 
-** Multi material usage: **
+**Multi material usage:**
+
 With multi material firmware, it is possible to unload all filaments, all filaments which were used during previous print or just current filament.
 
 **Example:**
