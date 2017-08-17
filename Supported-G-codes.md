@@ -299,13 +299,18 @@ Load filament
 ### M702
 Unload filament
 
-**Multi material:**
+####Multi material usage: 
 With multi material firmware, it is possible to unload all filaments, all filaments which were used during previous print or just current filament.
 
 **Example:**
-`M702` Unloads all filaments
-`M702 U` Unloads all filaments used during print
-`M702 C` Unloads filament in currently active extruder
+`M702` 
+Unloads all filaments
+
+`M702 U` 
+Unloads all filaments used during print
+
+`M702 C` 
+Unloads filament in currently active extruder
 
 ### M907
 Set stepper motor current
