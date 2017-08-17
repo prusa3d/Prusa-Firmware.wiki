@@ -295,6 +295,7 @@ Previous print settings (fan speed and feemultiply, nozzle target temperature) a
 
 ### M701
 Load filament
+
 When using multi material printer M701 loads filament in currently active extruder.
 
 ### M702
