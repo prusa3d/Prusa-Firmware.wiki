@@ -299,8 +299,27 @@ Load filament
 ### M702
 Unload filament
 
+**Multi material:**
+With multi material firmware, it is possible to unload all filaments, all filaments which were used during previous print or just current filament.
+
+**Example:**
+`M702` Unloads all filaments
+`M702 U` Unloads all filaments used during print
+`M702 C` Unloads filament in currently active extruder
+
 ### M907
 Set stepper motor current
+
+# T-Codes
+
+Select tool.
+This is used with multi material printer for switching between extruders.
+**Example:**
+`T0`
+First extruder (counted from the left) will be used.
+
+`T?`
+Envokes menu on LCD display for selecting which extruder to use.
 
 # PRUSA-codes
 ### PRUSA Ping
