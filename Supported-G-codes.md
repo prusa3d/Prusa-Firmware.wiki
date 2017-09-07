@@ -53,10 +53,14 @@ Mesh bed leveling
 Print mesh bed leveling status and bed profile if activated
 
 ### G86
+Prusa3D specific
+
 Disable babystep correction after home.
 This G-code will be performed at the start of a calibration script.
 
 ### G87
+Prusa3D specific
+
 Enable babystep correction after home.
 This G-code will be performed at the end of a calibration script.
 
