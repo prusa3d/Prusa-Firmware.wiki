@@ -28,6 +28,7 @@ Retract recover
 Home axis
 
 **Examples:**
+
 `G28 W`
 Home x, y and z axes.
 
