@@ -26,9 +26,11 @@ Retract recover
 
 ### G28
 Home axis
+
 **Examples:**
 `G28 W`
 Home x, y and z axes.
+
 `G28`
 Home x, y and z axes and then runs mesh bed leveling (G80).
 
@@ -231,8 +233,11 @@ Set max. feedrate in mm/sec.
 
 ### M204
 Sets acceleration.
+
 S - normal moves
+
 T - filament only moves
+
 **Example:**
 `M204 S1000`
 
