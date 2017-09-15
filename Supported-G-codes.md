@@ -257,6 +257,16 @@ T - filament only moves
 ### M220
 Set speed factor override percentage.
 
+**Exmaple:**
+
+`M220 Sxxx` -sets speed factor
+
+`M220 Sxxx` B -sets new speed factor and backups current speed factor
+
+`M220 B` -just backups current speed factor
+
+`M220 R` -restore saved speed factor
+
 ### M221
 Set extrude factor override percentage.
 
