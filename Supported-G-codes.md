@@ -261,7 +261,7 @@ Set speed factor override percentage.
 
 `M220 Sxxx` -sets speed factor
 
-`M220 Sxxx` B -sets new speed factor and backups current speed factor
+`M220 Sxxx B` -backups current speed factor and then sets new speed factor
 
 `M220 B` -just backups current speed factor
 
