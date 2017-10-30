@@ -36,6 +36,7 @@ Home x, y and z axes.
 Home x, y and z axes and then runs mesh bed leveling (G80).
 
 ### G30
+Single Z Probe
 
 ### G76
 Induction probe temperature calibration.
