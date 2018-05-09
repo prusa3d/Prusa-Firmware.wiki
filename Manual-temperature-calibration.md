@@ -1,6 +1,6 @@
 ## Manual temperature calibration procedure:
 
-1. Disable temperature calibration by `M861 Z` gcode. This will store zero offsets to EEPROM for all PINDA probe temperatures in 35 - 60 °C range. This step is not a must. You can check with `M861 ?` which values are currently stored in EEPROM.
+1. Disable temperature calibration by `M861 Z` gcode. This will store zero offsets to EEPROM for all PINDA probe temperatures in 35 - 60 °C range. You can check with `M861 ?` which values are currently stored in EEPROM.
 
 2. Prepare a gcode file with a nice big first layer for PLA. Add the `M860 Sx` Gcode (wait for PINDA probe temperature) into this file's start sequence.
 
