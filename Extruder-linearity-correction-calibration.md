@@ -9,7 +9,7 @@ Bigest distortion appears when the wave crossing zero point (around zero point),
 
 1. Print calibration object, use filament Prusa-PLA silver, or similar.
 
-2. Find place with best surface on the calibration object calculate correction factor.
+2. Find place with best surface on the calibration object and calculate correction factor.
 
 3. Adjust Settings/E-correct to calculated value.
 
