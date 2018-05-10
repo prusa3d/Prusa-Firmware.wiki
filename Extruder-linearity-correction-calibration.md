@@ -12,3 +12,10 @@ Bigest distortion appears when the wave crossing zero point (around zero point),
 2. Find place with best surface on the calibration object calculate correction factor.
 
 3. Adjust Settings/E-correct to calculated value.
+
+## Calibration object - [ECOR_TOWER](https://github.com/prusa3d/Prusa3D-Test-Objects/tree/master/MK3/ECOR_TOWER)
+
+### Download: [ECOR_TOWER.gcode](https://raw.githubusercontent.com/Prusa3D/Prusa3D-Test-Objects/master/MK3/ECOR_TOWER/PLA_MK3_ECOR_TOWER.gcode)
+
+![ECOR_TOWER.svg](https://github.com/Prusa3D/Prusa3D-Test-Objects/blob/master/MK3/ECOR_TOWER/ECOR_TOWER.svg)
+
