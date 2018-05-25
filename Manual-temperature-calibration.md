@@ -9,8 +9,7 @@
 4. Print gcode files. Adjust live Z for each file to achieve the perfect first layer each time. Note down each live Z value for each PINDA temperature.
 
 5. Calculate the ustep values for each temperature T (40, 45, 50, 55, 60). 
-Calculation for live adjust values in milimeters:
-
+Calculation for live adjust values in milimeters: 
 usteps(T) = (live_adjust(35) - live_adjust(T)) * 400
 
 5. Store calculated offsets to EEPROM using `M861 Sxxx Iyyy` (set compensation ustep value S for compensation table index I). You can check with `M861 ?` which values are currently stored in EEPROM.
