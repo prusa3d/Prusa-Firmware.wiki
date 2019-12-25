@@ -1,1 +1,1 @@
-[Doxygen generated documeantation](https://prusa3d.github.io/Prusa-Firmware-Doc/group__GCodes.html)
+[Doxygen generated documentation](https://prusa3d.github.io/Prusa-Firmware-Doc/group__GCodes.html)
