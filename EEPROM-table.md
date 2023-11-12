@@ -1,0 +1,1 @@
+[EEPROM table](https://prusa3d.github.io/Prusa-Firmware-Doc/Prusa-Firmware/group__eeprom__table.html)
